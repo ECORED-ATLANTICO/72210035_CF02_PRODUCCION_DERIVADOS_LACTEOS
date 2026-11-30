@@ -27,7 +27,7 @@
     separador
     
     #t_3_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 3.1 Higiene y buenas prácticas de manufactura durante el procesamiento 
+      h2 3.1 Higiene y Buenas Prácticas de Manufactura durante el procesamiento
 
     img(data-aos="fade-up", src="@/assets/curso/tema3/3.png", alt="")
     .row.justify-content-center.z-2
@@ -42,12 +42,12 @@
       .col-lg-8
         .bg-primario-p5.p-4.py-3.rounded-4.mb-3
           p.mb-0 Las Buenas Prácticas de Manufactura (BPM) reúnen medidas y procedimientos orientados a elaborar alimentos bajo condiciones higiénicas y controladas. En la producción de derivados lácteos incluyen la higiene del personal, la limpieza y desinfección de equipos e instalaciones, el manejo adecuado de materias primas y utensilios, la prevención de la contaminación cruzada y el control de las condiciones del proceso. 
-        p.mb-0 Para comprender mejor cómo se aplican las Buenas Prácticas de Manufactura durante el procesamiento de productos lácteos, es útil observar los principales aspectos que deben mantenerse bajo control en cada etapa, como se muestran a continuación:  
+        p.mb-0 Para comprender mejor cómo se aplican las Buenas Prácticas de Manufactura durante el procesamiento de productos lácteos, es útil observar los principales aspectos que deben mantenerse bajo control en cada etapa, como se describen a continuación:  
 
     .fullwidth-bg.fullwidth-bg--1
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 2.
-      span Higiene y buenas prácticas de manufactura para el procesamiento de productos lácteos
+      span Higiene y Buenas Prácticas de Manufactura para el procesamiento de productos lácteos
     img.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5-mob.png", alt="La figura presenta una escena informativa sobre el trabajo higiénico y organizado en el procesamiento de productos lácteos. A través de varias imágenes y recuadros, se muestran acciones, condiciones y controles que ayudan a proteger la calidad del producto durante su elaboración. Se observan personas, equipos, áreas de trabajo y actividades relacionadas con la manipulación segura, la limpieza, la verificación de insumos y el mantenimiento de condiciones adecuadas en el entorno productivo. En conjunto, la imagen explica de manera visual que obtener un producto confiable no depende de una sola acción, sino del cumplimiento permanente de prácticas adecuadas en todo el proceso.")
     img.mb-2.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5.png", alt="La figura presenta una escena informativa sobre el trabajo higiénico y organizado en el procesamiento de productos lácteos. A través de varias imágenes y recuadros, se muestran acciones, condiciones y controles que ayudan a proteger la calidad del producto durante su elaboración. Se observan personas, equipos, áreas de trabajo y actividades relacionadas con la manipulación segura, la limpieza, la verificación de insumos y el mantenimiento de condiciones adecuadas en el entorno productivo. En conjunto, la imagen explica de manera visual que obtener un producto confiable no depende de una sola acción, sino del cumplimiento permanente de prácticas adecuadas en todo el proceso.")
 
@@ -137,7 +137,7 @@
               TarjetaAudio.mb-3(
                 texto="Antes de transformar: calidad, conservación e higiene de la leche"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/72210035_CF02_Podcast_01.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
 
 

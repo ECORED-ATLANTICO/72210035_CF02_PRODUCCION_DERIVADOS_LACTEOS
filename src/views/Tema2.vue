@@ -24,9 +24,9 @@
 
     .row.justify-content-center.align-items-center.z-2
       .col-lg-9
-        .bg-contenido-a5.p-4.py-3.rounded-4.mb-3
+        .bg-contenido-a5.p-4.py-3.rounded-4.mb-4
           p.mb-0 El laboratorio y la conservación de la leche reúnen las prácticas, procedimientos y condiciones necesarias para trabajar con esta materia prima de manera segura y mantener sus características durante el tiempo previo a su transformación.
-        p.mb-0 El laboratorio permite realizar controles y verificaciones bajo condiciones organizadas, mientras que la conservación busca limitar los cambios que pueden afectar la estabilidad, la calidad y la inocuidad del producto. 
+        p El laboratorio permite realizar controles y verificaciones bajo condiciones organizadas, mientras que la conservación busca limitar los cambios que pueden afectar la estabilidad, la calidad y la inocuidad del producto. 
         p.mb-0 Ambos aspectos están estrechamente relacionados, ya que una muestra correctamente manipulada y una leche adecuadamente conservada ofrecen mejores condiciones para obtener resultados confiables y continuar con los procesos productivos. 
       .col-sm-8.col-lg-3.d-none.d-lg-block
         figure
@@ -86,7 +86,7 @@
 
     .bg-vaca.p-4.rounded-4.z-2.mb-5
       .tarjeta.tarjeta--blanca.p-4.rounded-4.py-3
-        p.mb-0 Los métodos y tratamientos de conservación de la leche son procedimientos utilizados para mantener su calidad e inocuidad durante un periodo determinado. Algunos actúan mediante el frío, reduciendo la velocidad de crecimiento microbiano, mientras que otros utilizan calor para disminuir o destruir microorganismos. La elección depende del uso posterior de la leche y del producto que se desea elabora. Entre los métodos de conservación más comunes tenemos: 
+        p.mb-0 Los métodos y tratamientos de conservación de la leche son procedimientos utilizados para mantener su calidad e inocuidad durante un periodo determinado. Algunos actúan mediante el frío, reduciendo la velocidad de crecimiento microbiano, mientras que otros utilizan calor para disminuir o destruir microorganismos. La elección depende del uso posterior de la leche y del producto que se desea elaborar. Entre los métodos de conservación más comunes tenemos: 
 
     TabsC.color-acento-contenido.mb-5.z-2
       .p-4(titulo="Refrigeración")

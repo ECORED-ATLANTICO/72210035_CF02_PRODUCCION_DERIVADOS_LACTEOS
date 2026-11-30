@@ -22,7 +22,7 @@ export default {
       tema: 'Control de calidad, conservación y elaboración de derivados lácteos',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> verificar la comprensión de los conceptos, principios y relaciones desarrollados en el Componente Formativo, mediante la identificación, comprensión y aplicación conceptual de los fundamentos del Control de calidad, conservación y elaboración de derivados lácteos.',
+        '<b> Objetivo:</b> verificar la comprensión de los conceptos, principios y relaciones desarrollados en el componente formativo, mediante la identificación, comprensión y aplicación conceptual de los fundamentos del Control de calidad, conservación y elaboración de derivados lácteos.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',

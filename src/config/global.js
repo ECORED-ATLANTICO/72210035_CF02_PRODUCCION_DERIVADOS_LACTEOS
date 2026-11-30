@@ -71,7 +71,7 @@ export default {
           {
             numero: '3.1',
             titulo:
-              'Higiene y buenas prácticas de manufactura durante el procesamiento ',
+              'Higiene y Buenas Prácticas de Manufactura durante el procesamiento',
             hash: 't_3_1',
           },
           {

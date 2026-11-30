@@ -119,7 +119,7 @@
               TarjetaAudio.mb-3(
                 texto="Cuando la leche se transforma: fermentación, yogur y queso"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/72210035_CF02_Podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = false")
 
 
